@@ -1,7 +1,11 @@
 name = "aoc2026"
 version = "0.1.0"
-defaultTargets = ["day1"]
+defaultTargets = ["day1", "day2"]
 
 [[lean_exe]]
 name = "day1"
 root = "Day1"
+
+[[lean_exe]]
+name = "day2"
+root = "Day2"
